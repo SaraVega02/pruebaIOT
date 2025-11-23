@@ -2,7 +2,6 @@ package com.example.prueba.screens
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.text.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -15,6 +14,8 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.example.prueba.nav.Route
 import com.example.prueba.ui.theme.PruebaTheme
+import com.example.prueba.R
+import com.example.prueba.screens.login.AuthViewModel
 
 
 @Composable
@@ -76,7 +77,7 @@ fun LoginContent(
 }
 
 @Composable
-fun LoginScreen(nav: NavController) {
+fun LoginScreen(nav: NavController, vm: AuthViewModel) {
     var user by remember { mutableStateOf("") }
     var pass by remember { mutableStateOf("") }
     LoginContent(
